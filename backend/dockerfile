@@ -1,0 +1,7 @@
+From node:20-alpine
+workdir /app
+copy ./package.json .
+copy . .
+run npm install
+EXPOSE 5000
+CMD [ "node", "server.js"]
